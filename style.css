@@ -1,0 +1,397 @@
+/* Enhanced, responsive portfolio styles with modern touches */
+:root {
+    --bg: #f0f4f8; /* Light background */
+    --bg-alt: #1e293b; /* Dark background */
+    --card: #ffffff; /* White cards */
+    --card-alt: #334155; /* Dark cards */
+    --text: #1e293b; /* Dark text */
+    --muted: #64748b; /* Muted text */
+    --accent: #0b84ff; /* Blue accent */
+    --accent-hover: #0056cc;
+    --radius: 10px;
+    --container: 1100px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    transition: var(--transition);
+}
+
+body.dark-mode {
+    --bg: var(--bg-alt);
+    --card: var(--card-alt);
+    background: var(--bg);
+    color: #ffffff;
+}
+
+/* Overrides for dark mode */
+body.dark-mode .card {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .skills-list li {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .project {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1));
+}
+
+.container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: transparent;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: var(--text);
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.nav-toggle:hover {
+    background: var(--accent);
+}
+
+.hero {
+    padding: 4rem 0;
+    background: linear-gradient(90deg, rgba(11, 132, 255, 0.06), transparent);
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* New: Flex layout for hero */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem; /* Space between left and right */
+}
+
+.hero-text {
+    flex: 1; /* Takes up available space on left */
+}
+
+.hero-right {
+    flex: 0 0 500px; /* Fixed width ~500px for image and info */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.profile-photo {
+    width: 500px; /* ~500px as requested */
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    transition: var(--transition);
+}
+
+.profile-photo:hover {
+    transform: scale(1.05); /* Subtle hover effect */
+}
+
+.hero-info {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 1rem;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+}
+
+.hero-info h3 {
+    margin: 0 0 0.5rem 0;
+    color: var(--accent);
+}
+
+.hero-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.hero-info li {
+    margin-bottom: 0.5rem;
+}
+
+.hero .lead {
+    color: var(--muted);
+    max-width: 700px;
+    margin-bottom: 1rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: var(--transition);
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn-secondary:hover {
+    background: var(--accent);
+    color: white;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 1.25rem;
+    border-radius: var(--radius);
+    margin: 1rem 0;
+    transition: var(--transition);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.skills-filter {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid var(--muted);
+    color: var(--muted);
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skills-list li {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    color: var(--muted);
+    list-style: none;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.skills-list li.highlighted {
+    background: var(--accent);
+    color: white;
+    box-shadow: 0 0 10px var(--accent);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.project {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), transparent);
+    padding: 0.8rem;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.project-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+.linkedin-icon {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.site-footer {
+    padding: 2rem 0;
+    color: var(--muted);
+    text-align: center;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    display: none;
+    z-index: 100;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        right: 16px;
+        background: var(--card);
+        padding: 1rem;
+        border-radius: 8px;
+        flex-direction: column;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    .nav-links.open {
+        display: flex;
+    }
+    .nav-toggle {
+        display: inline-block;
+    }
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 420px) {
+    .container {
+        padding: 1rem;
+    }
+    .hero {
+        padding: 2rem 0;
+    }
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Contact section: Vertical layout (one item per line) */
+.contact-row {
+    display: block; /* Changes to vertical stacking */
+}
+
+.contact-item {
+    display: flex; /* Keeps horizontal alignment within each item (label + icon + link) */
+    align-items: center; /* Centers everything in the item */
+    gap: 0.3rem; /* Small space between label, icon, and link */
+    margin-bottom: 0.5rem; /* Space between vertical items */
+}
+
+.contact-label {
+    font-weight: bold; /* Makes headings stand out */
+    color: var(--text); /* Matches your theme */
+    font-size: 0.9rem; /* Slightly smaller for balance */
+}
+
+/* Contact icons: Smaller size (20px) for a compact look, all same size */
+.contact-icon {
+    width: 20px !important; /* Forces width to 20px */
+    height: 20px !important; /* Forces height to 20px */
+    vertical-align: middle; /* Aligns with text */
+    object-fit: cover; /* Fits image as a square without distortion */
+    flex-shrink: 0; /* Prevents shrinking */
+}

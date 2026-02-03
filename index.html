@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Website of Pragati — B.Tech CSE student and developer">
+    <meta name="keywords" content="Pragati, CSE student, Python, C++, web development, projects">
+    <meta name="author" content="Pragati">
+    <title>Pragati Mishra — CSE Student</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <nav class="nav">
+        <a class="brand" href="#">Pragati Mishra</a>
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">Menu</button>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content"> <!-- Flex layout for side-by-side -->
+            <div class="hero-text"> <!-- Left: Text and buttons -->
+                <h1 id="name">Hi — I’m Pragati 👋</h1>
+                <p class="lead">B.Tech CSE student passionate about problem-solving, algorithms, and building projects in Python, C++, and web technologies.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="#projects">See my projects</a>
+                    <a class="btn btn-secondary" href="resume.pdf" download>Download Resume</a>
+                    <button id="dark-mode-toggle" class="btn btn-secondary" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+                </div>
+            </div>
+            <div class="hero-right"> <!-- Right: Image and info -->
+                <img src="images/profile.jpg" alt="Pragati's profile photo" class="profile-photo">
+                <div class="hero-info">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>🎓 Pursuing B.Tech CSE</li>
+            
+                        <li>🚀 Building web apps & algorithms</li>
+                        <li>📚 Always learning new tech</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <p>I am a dedicated Computer Science student with a focus on enhancing problem-solving skills through coding and real-world projects. I love exploring new programming languages, contributing to open-source tools, and tackling challenges in data structures and algorithms. When not coding, you'll find me reading tech blogs or experimenting with AI concepts.</p>
+        </section>
+
+        <section id="education" class="card">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>School</strong> - PM Shri Kendriya Vidyalaya Aliganj Lucknow</li>
+                 <li><strong>B.Tech in Computer Science and Engineering</strong> - Graphic Era Hill University, Expected Graduation: 2028 | GPA: 7.8</li>
+        <li><strong>Key Courses:</strong> Data Structures, Web Development, Machine Learning (Beginner), DBMS, MySQL</li>
+        <li><strong>Certifications:</strong>
+            <ol>
+                <li><a href="https://www.linkedin.com/posts/pragati-mishra-28a249322_aws-machinelearning-artificialintelligence-activity-7415431578673242112-CIJA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFGMukoBBt5CSXePnntiMRqlYMSqGvMGHU4" target="_blank" rel="noopener">AWS Machine Learning Certification</a></li>
+                <li><a href="https://www.linkedin.com/posts/pragati-mishra-28a249322_generativeai-guvi-learningjourney-activity-7415420705011535872-FrnE?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFGMukoBBt5CSXePnntiMRqlYMSqGvMGHU4" target="_blank" rel="noopener">Generative AI Certification (GUVI)</a></li>
+            </ol>
+        </li>
+    </ul>
+</section>
+
+        <section id="skills" class="card">
+            <h2>Skills</h2>
+            <div class="skills-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="programming">Programming</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+            </div>
+            <ul class="skills-list">
+                <li class="skill-item programming" onmouseover="highlight(this)" onmouseout="removeHighlight(this)">Python</li>
+                <li class="skill-item programming" onmouseover="highlight(this)" onmouseout="removeHighlight(this)">C / C++</li>
+                <li class="skill-item web" onmouseover="highlight(this)" onmouseout="removeHighlight(this)">HTML & CSS</li>
+                <li class="skill-item web" onmouseover="highlight(this)" onmouseout="removeHighlight(this)">JavaScript</li>
+                <li class="skill-item programming" onmouseover="highlight(this)" onmouseout="removeHighlight(this)">Data Structures & Algorithms</li>
+                <li class="skill-item programming" onmouseover="highlight(this)" onmouseout="removeHighlight(this)">Java </li>
+            </ul>
+        </section>
+
+        <section id="projects" class="card">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project">
+                    <h3>ATM Interface (C)</h3>
+                    <p>A file-based ATM system with user authentication, balance checks, and transaction operations. Demonstrates file I/O and basic security concepts.</p>
+                    <a href="https://github.com/pragatim20/atm-interface" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
+                </article>
+                <article class="project">
+                    <h3>Student Portfolio (HTML/CSS/JS)</h3>
+                    <p>This responsive portfolio website showcasing my skills and projects, built with vanilla HTML, CSS, and JavaScript.</p>
+                    <a href="https://github.com/pragatim20/portfolio" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
+                </article>
+              
+            </div>
+        </section>
+
+       <section id="contact" class="card">
+    <h2><strong>Contact </strong></h2>
+    <!-- Horizontal row using Flexbox -->
+    <div class="contact-row">
+        <!-- Phone: Heading + Icon + Link -->
+        <div class="contact-item">
+            <img src="images/contact-icon.png" alt="Phone" class="contact-icon">
+            <span class="contact-label">Phone:</span>
+           
+            <a href="tel:+917905010592">+91 7905010592</a>
+        </div>
+        <!-- GitHub: Heading + Icon + Link -->
+        <div class="contact-item">
+            <img src="images/github-icon.png" alt="GitHub" class="contact-icon">
+            <span class="contact-label">GitHub:</span>
+            
+            <a href="https://github.com/pragatim20" target="_blank" rel="noopener">github.com/pragatim20</a>
+        </div>
+        <!-- LinkedIn: Heading + Icon + Link -->
+        <div class="contact-item">
+             <img src="images/linkedin-icon.png" alt="LinkedIn" class="contact-icon">
+            <span class="contact-label">LinkedIn:</span>
+           
+            <a href="https://www.linkedin.com/in/pragati-mishra-28a249322" target="_blank" rel="noopener">linkedin.com/in/pragati-mishra-28a249322</a>
+        </div>
+        <!-- Email: Heading + Icon + Link -->
+        <div class="contact-item">
+            <img src="images/email-icon.png" alt="Email" class="contact-icon">
+            <span class="contact-label">Email:</span>
+            
+            <a href="mailto:pragatimishradm@gmail.com">pragatimishradm@gmail.com</a>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Pragati — Built with care using HTML, CSS, and JS.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="btn back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+Pragati Mishra
+B.Tech Computer Science Student | Graphic Era Hill University
+Email: pragatimishradm@gmail.com | Phone: +91 7905010592
+LinkedIn: linkedin.com/in/pragati-mishra-28a249322 | GitHub: github.com/pragatim20
+
+Objective:
+Dedicated Computer Science student passionate about problem-solving, algorithms, and web development. Seeking opportunities to apply skills in Python, C++, and full-stack projects.
+
+Education:
+- B.Tech in Computer Science and Engineering
+  Graphic Era Hill University, Expected Graduation: 2028
+  GPA: 7.8
+
+Key Courses:
+- Data Structures, Web Development, Machine Learning (Beginner), DBMS, MySQL
+
+Certifications:
+1. AWS Machine Learning Certification
+2. Generative AI Certification (GUVI)
+
+Skills:
+- Programming: Python, C / C++, JavaScript
+- Web: HTML, CSS, Git & Version Control
+- Other: Data Structures & Algorithms
+
+Projects:
+- ATM Interface (C): File-based ATM with authentication and operations.
+- Student Portfolio (HTML/CSS/JS): Responsive website showcasing skills.
+
+Experience:
+- (Add any internships or jobs here if applicable)
+
+Interests:
+- Coding challenges, open-source contributions, tech blogs, AI experiments.
